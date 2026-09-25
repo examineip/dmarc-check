@@ -1,0 +1,21 @@
+{
+  "name": "dmarc-check",
+  "version": "1.0.0",
+  "description": "Can someone send email as this domain? SPF with the 10-lookup limit counted recursively, DMARC with parent inheritance and duplicate-record handling, DKIM selector probing.",
+  "main": "dmarc-check.js",
+  "private": true,
+  "scripts": {
+    "test": "node tests/run.js",
+    "live": "node tests/live.js"
+  },
+  "keywords": ["dmarc", "spf", "dkim", "email", "spoofing", "dns", "rfc7208", "rfc7489"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/examineip/dmarc-check.git"
+  },
+  "homepage": "https://tools.examineip.com/dmarc-checker/",
+  "engines": {
+    "node": ">=18"
+  }
+}

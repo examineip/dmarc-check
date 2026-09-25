@@ -1,0 +1,2045 @@
+{
+ "captured": "2026-09-25",
+ "note": "Real DNS-over-HTTPS responses (dns.google) captured on the date above, with every SPF include and redirect followed. Regression fixtures, not a live check.",
+ "responses": {
+  "3ph1._spf.paypal.com|TXT": {
+   "AD": true,
+   "Answer": [
+    {
+     "TTL": 1017,
+     "data": "v=spf1 ip4:208.201.241.163 ip4:67.72.99.26 ip4:206.165.246.80/29 ip4:64.127.115.252 ip4:194.64.234.129 ip4:65.110.161.77 ip4:204.13.11.48/29 ip4:63.80.14.0/23 ip4:208.64.132.0/22 ip4:81.223.46.0/27 ip4:216.136.168.80/28 ip4:129.41.77.70 ~all",
+     "name": "3ph1._spf.paypal.com.",
+     "type": 16
+    }
+   ],
+   "CD": false,
+   "Question": [
+    {
+     "name": "3ph1._spf.paypal.com.",
+     "type": 16
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "3ph2._spf.paypal.com|TXT": {
+   "AD": true,
+   "Answer": [
+    {
+     "TTL": 3539,
+     "data": "v=spf1 ip4:208.85.50.137 ip4:157.151.208.65 ip4:208.40.232.70 ip4:12.130.86.238 ip4:198.178.234.57 ip4:67.221.168.65 ip4:216.136.162.120/29 ip4:216.136.162.65 ip4:74.112.67.243 ip4:204.92.114.187 ip4:65.212.180.36 ip4:8.20.114.31 ~all",
+     "name": "3ph2._spf.paypal.com.",
+     "type": 16
+    }
+   ],
+   "CD": false,
+   "Question": [
+    {
+     "name": "3ph2._spf.paypal.com.",
+     "type": 16
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "3ph3._spf.paypal.com|TXT": {
+   "AD": true,
+   "Answer": [
+    {
+     "TTL": 1152,
+     "data": "v=spf1 ip4:8.20.114.31 ip4:108.175.18.45 ip4:108.175.30.45 ip4:54.244.242.0/24 ip4:209.67.98.46 ip4:206.25.247.143 ip4:209.46.117.179 ip4:54.241.16.209 ip4:209.67.98.59 ip4:54.214.39.184 ip4:209.46.117.168 ip4:206.25.247.155 ip4:198.61.254.231 ~all",
+     "name": "3ph3._spf.paypal.com.",
+     "type": 16
+    }
+   ],
+   "CD": false,
+   "Question": [
+    {
+     "name": "3ph3._spf.paypal.com.",
+     "type": 16
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "3ph4._spf.paypal.com|TXT": {
+   "AD": true,
+   "Answer": [
+    {
+     "TTL": 300,
+     "data": "v=spf1 ip4:182.50.78.64/28 ip4:204.14.232.64/28 ip4:96.43.148.64/28 ip4:96.43.144.64/28 ip4:96.43.151.64/28 ip4:204.14.232.64/28 ip4:204.14.234.64/28 ip4:208.185.229.45 ip4:66.170.126.97 ip4:216.128.126.97 ip4:216.66.217.240/29 ip4:208.72.249.240/29 ~all",
+     "name": "3ph4._spf.paypal.com.",
+     "type": 16
+    }
+   ],
+   "CD": false,
+   "Comment": "Response from 2001:502:f3ff::88.",
+   "Question": [
+    {
+     "name": "3ph4._spf.paypal.com.",
+     "type": 16
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "_dmarc.cloudflare.com|TXT": {
+   "AD": true,
+   "Answer": [
+    {
+     "TTL": 300,
+     "data": "v=DMARC1; p=reject; sp=reject; adkim=r; aspf=r; pct=100; rua=mailto:a1c47f179bc04efd8ee4dcd4d85dfc65@dmarc-reports.cloudflare.net,mailto:rua@cloudflare.com",
+     "name": "_dmarc.cloudflare.com.",
+     "type": 16
+    }
+   ],
+   "CD": false,
+   "Comment": "Response from 162.159.5.6.",
+   "Question": [
+    {
+     "name": "_dmarc.cloudflare.com.",
+     "type": 16
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "_dmarc.docs.github.com|TXT": {
+   "AD": false,
+   "Authority": [
+    {
+     "TTL": 900,
+     "data": "ns-1707.awsdns-21.co.uk. awsdns-hostmaster.amazon.com. 1 7200 900 1209600 86400",
+     "name": "github.com.",
+     "type": 6
+    }
+   ],
+   "CD": false,
+   "Comment": "Response from 205.251.194.8.",
+   "Question": [
+    {
+     "name": "_dmarc.docs.github.com.",
+     "type": 16
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "_dmarc.example.com|TXT": {
+   "AD": true,
+   "Answer": [
+    {
+     "TTL": 300,
+     "data": "v=DMARC1;p=reject;sp=reject;adkim=s;aspf=s",
+     "name": "_dmarc.example.com.",
+     "type": 16
+    }
+   ],
+   "CD": false,
+   "Comment": "Response from 108.162.192.162.",
+   "Question": [
+    {
+     "name": "_dmarc.example.com.",
+     "type": 16
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "_dmarc.github.com|TXT": {
+   "AD": false,
+   "Answer": [
+    {
+     "TTL": 275,
+     "data": "v=DMARC1; p=quarantine; sp=reject; pct=100; rua=mailto:dmarc@github.com; ruf=mailto:dmarc@github.com; fo=1",
+     "name": "_dmarc.github.com.",
+     "type": 16
+    }
+   ],
+   "CD": false,
+   "Question": [
+    {
+     "name": "_dmarc.github.com.",
+     "type": 16
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "_dmarc.google.com|TXT": {
+   "AD": false,
+   "Answer": [
+    {
+     "TTL": 300,
+     "data": "v=DMARC1; p=reject; rua=mailto:mailauth-reports@google.com",
+     "name": "_dmarc.google.com.",
+     "type": 16
+    }
+   ],
+   "CD": false,
+   "Comment": "Response from 216.239.38.10.",
+   "Question": [
+    {
+     "name": "_dmarc.google.com.",
+     "type": 16
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "_dmarc.mail.google.com|TXT": {
+   "AD": false,
+   "Authority": [
+    {
+     "TTL": 60,
+     "data": "ns1.google.com. dns-admin.google.com. 987384001 900 900 1800 60",
+     "name": "google.com.",
+     "type": 6
+    }
+   ],
+   "CD": false,
+   "Comment": "Response from 216.239.32.10.",
+   "Question": [
+    {
+     "name": "_dmarc.mail.google.com.",
+     "type": 16
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 3,
+   "TC": false
+  },
+  "_dmarc.microsoft.com|TXT": {
+   "AD": false,
+   "Answer": [
+    {
+     "TTL": 1868,
+     "data": "v=DMARC1; p=reject; pct=100; rua=mailto:itex-rua@microsoft.com; ruf=mailto:itex-ruf@microsoft.com; fo=1",
+     "name": "_dmarc.microsoft.com.",
+     "type": 16
+    }
+   ],
+   "CD": false,
+   "Question": [
+    {
+     "name": "_dmarc.microsoft.com.",
+     "type": 16
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "_dmarc.paypal.com|TXT": {
+   "AD": true,
+   "Answer": [
+    {
+     "TTL": 116,
+     "data": "v=DMARC1; p=reject; rua=mailto:d@rua.agari.com,mailto:dmarc_agg@vali.email; ruf=mailto:d@ruf.agari.com,mailto:MTc4Mzcw@ruf.vali.email",
+     "name": "_dmarc.paypal.com.",
+     "type": 16
+    }
+   ],
+   "CD": false,
+   "Question": [
+    {
+     "name": "_dmarc.paypal.com.",
+     "type": 16
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "_netblocks.google.com|TXT": {
+   "AD": false,
+   "Answer": [
+    {
+     "TTL": 300,
+     "data": "v=spf1 ip4:74.125.0.0/16 ip4:209.85.128.0/17 ~all",
+     "name": "_netblocks.google.com.",
+     "type": 16
+    }
+   ],
+   "CD": false,
+   "Comment": "Response from 216.239.38.10.",
+   "Question": [
+    {
+     "name": "_netblocks.google.com.",
+     "type": 16
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "_netblocks2.google.com|TXT": {
+   "AD": false,
+   "Answer": [
+    {
+     "TTL": 300,
+     "data": "v=spf1 ip6:2001:4860:4000::/36 ip6:2404:6800:4000::/36 ip6:2607:f8b0:4000::/36 ip6:2800:3f0:4000::/36 ip6:2a00:1450:4000::/36 ip6:2c0f:fb50:4000::/36 ~all",
+     "name": "_netblocks2.google.com.",
+     "type": 16
+    }
+   ],
+   "CD": false,
+   "Comment": "Response from 216.239.38.10.",
+   "Question": [
+    {
+     "name": "_netblocks2.google.com.",
+     "type": 16
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "_spf-a.microsoft.com|TXT": {
+   "AD": false,
+   "Answer": [
+    {
+     "TTL": 3195,
+     "data": "v=spf1 ip4:216.99.5.67 ip4:216.99.5.68 ip4:202.177.148.100 ip4:203.122.32.250 ip4:202.177.148.110 ip4:213.199.128.139 ip4:213.199.128.145 ip4:207.46.50.72 ip4:207.46.50.82 ip4:65.55.42.224/28 include:spf.protection.outlook.com ~all",
+     "name": "_spf-a.microsoft.com.",
+     "type": 16
+    }
+   ],
+   "CD": false,
+   "Question": [
+    {
+     "name": "_spf-a.microsoft.com.",
+     "type": 16
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "_spf-b.microsoft.com|TXT": {
+   "AD": false,
+   "Answer": [
+    {
+     "TTL": 627,
+     "data": "v=spf1 include:_spf-mdm.microsoft.com ip4:207.46.22.35 ip4:207.46.22.98/29 ip4:217.77.141.52 ip4:217.77.141.59 ip4:203.32.4.25 ip4:23.103.224.0/19 ip4:206.191.224.0/19 ip4:65.52.80.137/32 ~all",
+     "name": "_spf-b.microsoft.com.",
+     "type": 16
+    }
+   ],
+   "CD": false,
+   "Question": [
+    {
+     "name": "_spf-b.microsoft.com.",
+     "type": 16
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "_spf-c.microsoft.com|TXT": {
+   "AD": false,
+   "Answer": [
+    {
+     "TTL": 187,
+     "data": "v=spf1 ip4:213.199.138.181 ip4:213.199.138.191 ip4:207.46.52.71 ip4:207.46.52.79 ip4:86.61.88.25 ip4:167.220.67.232/29 ip4:157.58.196.96/29 ip4:147.243.128.24 ip4:147.243.128.26 ip4:147.243.1.153 ip4:147.243.1.47 ip4:147.243.1.48 ~all",
+     "name": "_spf-c.microsoft.com.",
+     "type": 16
+    }
+   ],
+   "CD": false,
+   "Question": [
+    {
+     "name": "_spf-c.microsoft.com.",
+     "type": 16
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "_spf-mdm.microsoft.com|TXT": {
+   "AD": false,
+   "Answer": [
+    {
+     "TTL": 2326,
+     "data": "v=spf1 ip4:134.170.113.0/26 ip4:131.253.30.0/24 ip4:157.56.120.128/26 ip4:134.170.174.0/24 ip4:134.170.141.64/26 ip4:134.170.143.0/24 ip4:157.58.249.3 ip4:65.55.29.77 ip4:131.253.121.0/26 -all",
+     "name": "_spf-mdm.microsoft.com.",
+     "type": 16
+    }
+   ],
+   "CD": false,
+   "Question": [
+    {
+     "name": "_spf-mdm.microsoft.com.",
+     "type": 16
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "_spf-ssg-a.msft.net|TXT": {
+   "AD": false,
+   "Answer": [
+    {
+     "TTL": 50,
+     "data": "v=spf1 ip4:104.44.112.128/25 ip4:134.170.27.8 ip4:157.58.30.128/25 ip4:20.63.210.192/28 ip4:20.94.180.64/28 ip4:40.112.65.63 ip4:52.185.106.240/28 ip4:52.234.172.96/28 ip4:52.236.28.240/28 ip4:66.119.150.192/26 ~all",
+     "name": "_spf-ssg-a.msft.net.",
+     "type": 16
+    }
+   ],
+   "CD": false,
+   "Question": [
+    {
+     "name": "_spf-ssg-a.msft.net.",
+     "type": 16
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "_spf.google.com|TXT": {
+   "AD": false,
+   "Answer": [
+    {
+     "TTL": 300,
+     "data": "v=spf1 ip4:74.125.0.0/16 ip4:209.85.128.0/17 ip6:2001:4860:4864::/56 ip6:2404:6800:4864::/56 ip6:2607:f8b0:4864::/56 ip6:2800:3f0:4864::/56 ip6:2a00:1450:4864::/56 ip6:2c0f:fb50:4864::/56 ~all",
+     "name": "_spf.google.com.",
+     "type": 16
+    }
+   ],
+   "CD": false,
+   "Comment": "Response from 216.239.38.10.",
+   "Question": [
+    {
+     "name": "_spf.google.com.",
+     "type": 16
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "_spf.salesforce.com|TXT": {
+   "AD": true,
+   "Answer": [
+    {
+     "TTL": 1366,
+     "data": "v=spf1 exists:%{i}._spf.mta.salesforce.com -all",
+     "name": "_spf.salesforce.com.",
+     "type": 16
+    }
+   ],
+   "CD": false,
+   "Question": [
+    {
+     "name": "_spf.salesforce.com.",
+     "type": 16
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "_spf1-meo.microsoft.com|TXT": {
+   "AD": false,
+   "Answer": [
+    {
+     "TTL": 680,
+     "data": "v=spf1 ip4:52.235.253.128 ip4:20.141.10.196 ip4:20.118.139.208/30 ip4:20.98.194.68/30 ip4:20.83.222.104/30 ip4:20.88.157.184/30 ip4:20.59.80.4/30 ip4:20.51.6.32/30 ip4:20.97.34.220/30 ip4:20.107.239.64/30 ip4:20.105.209.76/30 ip4:20.98.148.156/30 ip4:20.69.8.108/30 ~all",
+     "name": "_spf1-meo.microsoft.com.",
+     "type": 16
+    }
+   ],
+   "CD": false,
+   "Question": [
+    {
+     "name": "_spf1-meo.microsoft.com.",
+     "type": 16
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "ab.sendgrid.net|TXT": {
+   "AD": false,
+   "Answer": [
+    {
+     "TTL": 1362,
+     "data": "v=spf1 ip4:223.165.113.0/24 ip4:223.165.115.0/24 ip4:223.165.118.0/23 ip4:223.165.120.0/23 ~all",
+     "name": "ab.sendgrid.net.",
+     "type": 16
+    }
+   ],
+   "CD": false,
+   "Question": [
+    {
+     "name": "ab.sendgrid.net.",
+     "type": 16
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "aspmx.pardot.com|TXT": {
+   "AD": false,
+   "Answer": [
+    {
+     "TTL": 3203,
+     "data": "v=spf1 include:et._spf.pardot.com -all",
+     "name": "aspmx.pardot.com.",
+     "type": 16
+    }
+   ],
+   "CD": false,
+   "Question": [
+    {
+     "name": "aspmx.pardot.com.",
+     "type": 16
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "cloudflare.com|MX": {
+   "AD": true,
+   "Answer": [
+    {
+     "TTL": 790,
+     "data": "10 mxa.global.inbound.cf-emailsecurity.net.",
+     "name": "cloudflare.com.",
+     "type": 15
+    },
+    {
+     "TTL": 790,
+     "data": "5 mxb-canary.global.inbound.cf-emailsecurity.net.",
+     "name": "cloudflare.com.",
+     "type": 15
+    },
+    {
+     "TTL": 790,
+     "data": "5 mxa-canary.global.inbound.cf-emailsecurity.net.",
+     "name": "cloudflare.com.",
+     "type": 15
+    },
+    {
+     "TTL": 790,
+     "data": "10 mxb.global.inbound.cf-emailsecurity.net.",
+     "name": "cloudflare.com.",
+     "type": 15
+    }
+   ],
+   "CD": false,
+   "Question": [
+    {
+     "name": "cloudflare.com.",
+     "type": 15
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "cloudflare.com|TXT": {
+   "AD": true,
+   "Answer": [
+    {
+     "TTL": 300,
+     "data": "atlassian-domain-verification=WxxKyN9aLnjEsoOjUYI6T0bb5vcqmKzaIkC9Rx2QkNb751G3LL/cus8/ZDOgh8xB",
+     "name": "cloudflare.com.",
+     "type": 16
+    },
+    {
+     "TTL": 300,
+     "data": "_neqmkgaq1lq9it5s8qmetrhbnu121wb",
+     "name": "cloudflare.com.",
+     "type": 16
+    },
+    {
+     "TTL": 300,
+     "data": "google-site-verification=ZdlQZLBBAPkxeFTCM1rpiB_ibtGff_JF5KllNKwDR9I",
+     "name": "cloudflare.com.",
+     "type": 16
+    },
+    {
+     "TTL": 300,
+     "data": "DirectFedAuthUrl=https://cloudflare-security.cloudflareaccess.com/cdn-cgi/access/sso/saml/dba6756ad312fc13c45f705cf7f5e87f4d658be016c41f950329aa4085b3abc1",
+     "name": "cloudflare.com.",
+     "type": 16
+    },
+    {
+     "TTL": 300,
+     "data": "databank-domain-verification-hkehd2=fzgu4kmbZwMoW99zENgO4u8NL",
+     "name": "cloudflare.com.",
+     "type": 16
+    },
+    {
+     "TTL": 300,
+     "data": "apple-domain-verification=DNnWJoArJobFJKhJ",
+     "name": "cloudflare.com.",
+     "type": 16
+    },
+    {
+     "TTL": 300,
+     "data": "google-site-verification=C7thfNeXVahkVhniiqTI1iSVnElKR_kBBtnEHkeGDlo",
+     "name": "cloudflare.com.",
+     "type": 16
+    },
+    {
+     "TTL": 300,
+     "data": "creatopy-domain-verification=97d2ca50-9b6f-4a21-9bdb-fbb630e4cec7",
+     "name": "cloudflare.com.",
+     "type": 16
+    },
+    {
+     "TTL": 300,
+     "data": "ZOOM_verify_7LFBvOO9SIigypFG2xRlMA",
+     "name": "cloudflare.com.",
+     "type": 16
+    },
+    {
+     "TTL": 300,
+     "data": "drift-domain-verification=f037808a26ae8b25bc13b1f1f2b4c3e0f78c03e67f24cefdd4ec520efa8e719f",
+     "name": "cloudflare.com.",
+     "type": 16
+    },
+    {
+     "TTL": 300,
+     "data": "stripe-verification=5096d01ff2cf194285dd51cae18f24fa9c26dc928cebac3636d462b4c6925623",
+     "name": "cloudflare.com.",
+     "type": 16
+    },
+    {
+     "TTL": 300,
+     "data": "facebook-domain-verification=h9mm6zopj6p2po54woa16m5bskm6oo",
+     "name": "cloudflare.com.",
+     "type": 16
+    },
+    {
+     "TTL": 300,
+     "data": "MS=ms70274184",
+     "name": "cloudflare.com.",
+     "type": 16
+    },
+    {
+     "TTL": 300,
+     "data": "uber-domain-verification=58086039-150a-42a4-a4be-b4032921aa0f",
+     "name": "cloudflare.com.",
+     "type": 16
+    },
+    {
+     "TTL": 300,
+     "data": "docker-verification=c578e21c-34fb-4474-9b90-d55ee4cba10c",
+     "name": "cloudflare.com.",
+     "type": 16
+    },
+    {
+     "TTL": 300,
+     "data": "_saml-domain-challenge.2dc00405-79cd-457b-b288-a119c6f0c7b7.71996d53-d178-4ba9-bef4-7f7e46edab74.cloudflare.com=1c8736fd-84b2-4197-985f-3fb2852f2457",
+     "name": "cloudflare.com.",
+     "type": 16
+    },
+    {
+     "TTL": 300,
+     "data": "_wkjc0fot0d7qrvrdt78bxkj2e2o67d2",
+     "name": "cloudflare.com.",
+     "type": 16
+    },
+    {
+     "TTL": 300,
+     "data": "DirectFedAuthUrl=https://cloudflare-security.cloudflareaccess.com/cdn-cgi/access/sso/saml/ebec933773c69c93420d13e6776adb8c4a190f6281f9d132bcebd7dcb0967bdd",
+     "name": "cloudflare.com.",
+     "type": 16
+    },
+    {
+     "TTL": 300,
+     "data": "miro-verification=bdd7dfa0a49adfb43ad6ddfaf797633246c07356",
+     "name": "cloudflare.com.",
+     "type": 16
+    },
+    {
+     "TTL": 300,
+     "data": "onetrust-domain-verification=bd5cd08a1e9644799fdb98ed7d60c9cb",
+     "name": "cloudflare.com.",
+     "type": 16
+    },
+    {
+     "TTL": 300,
+     "data": "v=spf1 ip4:199.15.212.0/22 ip4:173.245.48.0/20 include:_spf.google.com include:spf1.mcsv.net include:spf.mandrillapp.com include:mail.zendesk.com include:stspg-customer.com include:_spf.salesforce.com -all",
+     "name": "cloudflare.com.",
+     "type": 16
+    },
+    {
+     "TTL": 300,
+     "data": "liveramp-site-verification=EhH1MqgwbndTWl1AN64hOTKz7hc1s80yUpchLbgpfY0",
+     "name": "cloudflare.com.",
+     "type": 16
+    },
+    {
+     "TTL": 300,
+     "data": "asv=894f6d1f9f83bcf44e4b1bc40bc1c4aa",
+     "name": "cloudflare.com.",
+     "type": 16
+    },
+    {
+     "TTL": 300,
+     "data": "jamf-site-verification=c-eUvHBbhgFxMulFSY-QJQ",
+     "name": "cloudflare.com.",
+     "type": 16
+    },
+    {
+     "TTL": 300,
+     "data": "cisco-ci-domain-verification=27e926884619804ef987ae4aa1c4168f6b152ada84f4c8bfc74eb2bd2912ad72",
+     "name": "cloudflare.com.",
+     "type": 16
+    },
+    {
+     "TTL": 300,
+     "data": "logmein-verification-code=b3433c86-3823-4808-8a7e-58042469f654",
+     "name": "cloudflare.com.",
+     "type": 16
+    },
+    {
+     "TTL": 300,
+     "data": "status-page-domain-verification=r14frwljwbxs",
+     "name": "cloudflare.com.",
+     "type": 16
+    },
+    {
+     "TTL": 300,
+     "data": "stripe-verification=bf1a94e6b16ace2502a4a7fff574a25c8a45291054960c883c59be39d1788db9",
+     "name": "cloudflare.com.",
+     "type": 16
+    },
+    {
+     "TTL": 300,
+     "data": "canva-site-verification=oOyaVnHC-OiFoR1BPvetNA",
+     "name": "cloudflare.com.",
+     "type": 16
+    }
+   ],
+   "CD": false,
+   "Comment": "Response from 162.159.1.33.",
+   "Question": [
+    {
+     "name": "cloudflare.com.",
+     "type": 16
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "docs.github.com|MX": {
+   "AD": false,
+   "Authority": [
+    {
+     "TTL": 1800,
+     "data": "dns1.p08.nsone.net. hostmaster.nsone.net. 1656468023 43200 7200 1209600 3600",
+     "name": "github.com.",
+     "type": 6
+    }
+   ],
+   "CD": false,
+   "Comment": "Response from 198.51.44.72.",
+   "Question": [
+    {
+     "name": "docs.github.com.",
+     "type": 15
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "docs.github.com|TXT": {
+   "AD": false,
+   "Authority": [
+    {
+     "TTL": 1800,
+     "data": "dns1.p08.nsone.net. hostmaster.nsone.net. 1656468023 43200 7200 1209600 3600",
+     "name": "github.com.",
+     "type": 6
+    }
+   ],
+   "CD": false,
+   "Comment": "Response from 198.51.45.8.",
+   "Question": [
+    {
+     "name": "docs.github.com.",
+     "type": 16
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "et._spf.pardot.com|TXT": {
+   "AD": false,
+   "Answer": [
+    {
+     "TTL": 920,
+     "data": "v=spf1 ip4:198.245.81.0/24 ip4:136.147.176.0/24 ip4:13.111.0.0/16 ip4:136.147.182.0/24 ip4:136.147.135.0/24 ip4:199.122.123.0/24 -all",
+     "name": "et._spf.pardot.com.",
+     "type": 16
+    }
+   ],
+   "CD": false,
+   "Question": [
+    {
+     "name": "et._spf.pardot.com.",
+     "type": 16
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "example.com|MX": {
+   "AD": true,
+   "Answer": [
+    {
+     "TTL": 255,
+     "data": "0 .",
+     "name": "example.com.",
+     "type": 15
+    }
+   ],
+   "CD": false,
+   "Question": [
+    {
+     "name": "example.com.",
+     "type": 15
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "example.com|TXT": {
+   "AD": true,
+   "Answer": [
+    {
+     "TTL": 300,
+     "data": "v=spf1 -all",
+     "name": "example.com.",
+     "type": 16
+    },
+    {
+     "TTL": 300,
+     "data": "_k2n1y4vw3qtb4skdx9e7dxt97qrmmq9",
+     "name": "example.com.",
+     "type": 16
+    }
+   ],
+   "CD": false,
+   "Comment": "Response from 172.64.35.228.",
+   "Question": [
+    {
+     "name": "example.com.",
+     "type": 16
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "github.com|MX": {
+   "AD": false,
+   "Answer": [
+    {
+     "TTL": 184,
+     "data": "0 github-com.mail.protection.outlook.com.",
+     "name": "github.com.",
+     "type": 15
+    }
+   ],
+   "CD": false,
+   "Question": [
+    {
+     "name": "github.com.",
+     "type": 15
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "github.com|TXT": {
+   "AD": false,
+   "Answer": [
+    {
+     "TTL": 99,
+     "data": "atlassian-domain-verification=jjgw98AKv2aeoYFxiL/VFaoyPkn3undEssTRuMg6C/3Fp/iqhkV4HVV7WjYlVeF8",
+     "name": "github.com.",
+     "type": 16
+    },
+    {
+     "TTL": 99,
+     "data": "loom-site-verification=f3787154f1154b7880e720a511ea664d",
+     "name": "github.com.",
+     "type": 16
+    },
+    {
+     "TTL": 99,
+     "data": "apple-domain-verification=RyQhdzTl6Z6x8ZP4",
+     "name": "github.com.",
+     "type": 16
+    },
+    {
+     "TTL": 99,
+     "data": "facebook-domain-verification=39xu4jzl7roi7x0n93ldkxjiaarx50",
+     "name": "github.com.",
+     "type": 16
+    },
+    {
+     "TTL": 99,
+     "data": "docusign=087098e3-3d46-47b7-9b4e-8a23028154cd",
+     "name": "github.com.",
+     "type": 16
+    },
+    {
+     "TTL": 99,
+     "data": "google-site-verification=UTM-3akMgubp6tQtgEuAkYNYLyYAvpTnnSrDMWoDR3o",
+     "name": "github.com.",
+     "type": 16
+    },
+    {
+     "TTL": 99,
+     "data": "MS=ms58704441",
+     "name": "github.com.",
+     "type": 16
+    },
+    {
+     "TTL": 99,
+     "data": "miro-verification=d2e174fdb00c71e0bcf58f8e58c3da2dd80dcfa9",
+     "name": "github.com.",
+     "type": 16
+    },
+    {
+     "TTL": 99,
+     "data": "cursor-domain-verification-gtfwmt=1rfLOtiTngX5QSxD5HvNKTvm3",
+     "name": "github.com.",
+     "type": 16
+    },
+    {
+     "TTL": 99,
+     "data": "serval-domain-verification-ydryhj=qbkiEakpwEpTvHh5fIiCqtaue",
+     "name": "github.com.",
+     "type": 16
+    },
+    {
+     "TTL": 99,
+     "data": "stripe-verification=f88ef17321660a01bab1660454192e014defa29ba7b8de9633c69d6b4912217f",
+     "name": "github.com.",
+     "type": 16
+    },
+    {
+     "TTL": 99,
+     "data": "google-site-verification=82Le34Flgtd15ojYhHlGF_6g72muSjamlMVThBOJpks",
+     "name": "github.com.",
+     "type": 16
+    },
+    {
+     "TTL": 99,
+     "data": "krisp-domain-verification=ZlyiK7XLhnaoUQb2hpak1PLY7dFkl1WE",
+     "name": "github.com.",
+     "type": 16
+    },
+    {
+     "TTL": 99,
+     "data": "MS=6BF03E6AF5CB689E315FB6199603BABF2C88D805",
+     "name": "github.com.",
+     "type": 16
+    },
+    {
+     "TTL": 99,
+     "data": "MS=ms44452932",
+     "name": "github.com.",
+     "type": 16
+    },
+    {
+     "TTL": 99,
+     "data": "openai-domain-verification=dv-3nh33eQwdkotMIAzLrIDVZo1",
+     "name": "github.com.",
+     "type": 16
+    },
+    {
+     "TTL": 99,
+     "data": "calendly-site-verification=at0DQARi7IZvJtXQAWhMqpmIzpvoBNF7aam5VKKxP",
+     "name": "github.com.",
+     "type": 16
+    },
+    {
+     "TTL": 99,
+     "data": "TAILSCALE-xOzoDvFUzZr5YYVCQFuD",
+     "name": "github.com.",
+     "type": 16
+    },
+    {
+     "TTL": 99,
+     "data": "shopify-verification-code=t1YPwcmvnxZyBycaCpk1MPyWoFs72o",
+     "name": "github.com.",
+     "type": 16
+    },
+    {
+     "TTL": 99,
+     "data": "jamf-site-verification=XtaPNIYghF_e_xRDI8CjgQ",
+     "name": "github.com.",
+     "type": 16
+    },
+    {
+     "TTL": 99,
+     "data": "00Dd0000000hHE0=1TBKg000000TN2r",
+     "name": "github.com.",
+     "type": 16
+    },
+    {
+     "TTL": 99,
+     "data": "adobe-idp-site-verification=b92c9e999aef825edc36e0a3d847d2dbad5b2fc0e05c79ddd7a16139b48ecf4b",
+     "name": "github.com.",
+     "type": 16
+    },
+    {
+     "TTL": 99,
+     "data": "v=spf1 ip4:192.30.252.0/22 include:spf.protection.outlook.com include:_netblocks.google.com include:_netblocks2.google.com include:mail.zendesk.com include:_spf.salesforce.com include:servers.mcsv.net include:mktomail.com include:sendgrid.net ip4:62.253.227.114 ip4:166.78.69.169 ip4:166.78.69.170 ip4:166.78.71.131 ~all",
+     "name": "github.com.",
+     "type": 16
+    },
+    {
+     "TTL": 99,
+     "data": "anthropic-domain-verification-4az7qn=if8YWuRRqwLycGJDooumzHtxm",
+     "name": "github.com.",
+     "type": 16
+    }
+   ],
+   "CD": false,
+   "Question": [
+    {
+     "name": "github.com.",
+     "type": 16
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "google.com|MX": {
+   "AD": false,
+   "Answer": [
+    {
+     "TTL": 120,
+     "data": "10 smtp.google.com.",
+     "name": "google.com.",
+     "type": 15
+    }
+   ],
+   "CD": false,
+   "Question": [
+    {
+     "name": "google.com.",
+     "type": 15
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "google.com|TXT": {
+   "AD": false,
+   "Answer": [
+    {
+     "TTL": 92,
+     "data": "docusign=05958488-4752-4ef2-95eb-aa7ba8a3bd0e",
+     "name": "google.com.",
+     "type": 16
+    },
+    {
+     "TTL": 92,
+     "data": "onetrust-domain-verification=6d685f1d41a94696ad7ef771f68993e0",
+     "name": "google.com.",
+     "type": 16
+    },
+    {
+     "TTL": 92,
+     "data": "MS=E4A68B9AB2BB9670BCE15412F62916164C0B20BB",
+     "name": "google.com.",
+     "type": 16
+    },
+    {
+     "TTL": 92,
+     "data": "apple-domain-verification=30afIBcvSuDV2PLX",
+     "name": "google.com.",
+     "type": 16
+    },
+    {
+     "TTL": 92,
+     "data": "google-site-verification=TV9-DBe4R80X4v0M4U_bd_J9cpOJM0nikft0jAgjmsQ",
+     "name": "google.com.",
+     "type": 16
+    },
+    {
+     "TTL": 92,
+     "data": "google-site-verification=wD8N7i1JTNTkezJ49swvWW48f8_9xveREV4oB-0Hf5o",
+     "name": "google.com.",
+     "type": 16
+    },
+    {
+     "TTL": 92,
+     "data": "Z29vZ2xl",
+     "name": "google.com.",
+     "type": 16
+    },
+    {
+     "TTL": 92,
+     "data": "arcules-domain-verification=2R4t5G7nI6tRCo61lpxxbLksPYstxhGmtV75cpr8x9K",
+     "name": "google.com.",
+     "type": 16
+    },
+    {
+     "TTL": 92,
+     "data": "work-accounts-domain-verification=Tcj6JjIMZOw2KsSEw2Nt2rLae89tN6",
+     "name": "google.com.",
+     "type": 16
+    },
+    {
+     "TTL": 92,
+     "data": "onetrust-domain-verification=0d477fe608074e6f9c12bca7826035cc",
+     "name": "google.com.",
+     "type": 16
+    },
+    {
+     "TTL": 92,
+     "data": "google-site-verification=4ibFUgB-wXLQ_S7vsXVomSTVamuOXBiVAzpR5IZ87D0",
+     "name": "google.com.",
+     "type": 16
+    },
+    {
+     "TTL": 92,
+     "data": "cisco-ci-domain-verification=47c38bc8c4b74b7233e9053220c1bbe76bcc1cd33c7acf7acd36cd6a5332004b",
+     "name": "google.com.",
+     "type": 16
+    },
+    {
+     "TTL": 92,
+     "data": "v=spf1 include:_spf.google.com ~all",
+     "name": "google.com.",
+     "type": 16
+    },
+    {
+     "TTL": 92,
+     "data": "facebook-domain-verification=22rm551cu4k0ab0bxsw536tlds4h95",
+     "name": "google.com.",
+     "type": 16
+    },
+    {
+     "TTL": 92,
+     "data": "docusign=1b0a6754-49b1-4db5-8540-d2c12664b289",
+     "name": "google.com.",
+     "type": 16
+    },
+    {
+     "TTL": 92,
+     "data": "globalsign-smime-dv=CDYX+XFHUw2wml6/Gb8+59BsH31KzUr6c1l2BPvqKX8=",
+     "name": "google.com.",
+     "type": 16
+    },
+    {
+     "TTL": 92,
+     "data": "_r4rd1pvwyrpi7sw4a3hzmw8e51yh9td",
+     "name": "google.com.",
+     "type": 16
+    }
+   ],
+   "CD": false,
+   "Question": [
+    {
+     "name": "google.com.",
+     "type": 16
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "mail.google.com|MX": {
+   "AD": false,
+   "Authority": [
+    {
+     "TTL": 60,
+     "data": "ns1.google.com. dns-admin.google.com. 987384001 900 900 1800 60",
+     "name": "google.com.",
+     "type": 6
+    }
+   ],
+   "CD": false,
+   "Comment": "Response from 216.239.38.10.",
+   "Question": [
+    {
+     "name": "mail.google.com.",
+     "type": 15
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "mail.google.com|TXT": {
+   "AD": false,
+   "Answer": [
+    {
+     "TTL": 21600,
+     "data": "google-site-verification=PncXpRKRCAlDAdlesTtNFf6k9TvgxgcRfojdaKkEACY",
+     "name": "mail.google.com.",
+     "type": 16
+    }
+   ],
+   "CD": false,
+   "Comment": "Response from 216.239.38.10.",
+   "Question": [
+    {
+     "name": "mail.google.com.",
+     "type": 16
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "mail.zendesk.com|TXT": {
+   "AD": false,
+   "Answer": [
+    {
+     "TTL": 1423,
+     "data": "v=spf1 ip4:103.151.192.0/23 ip4:185.12.80.0/22 ip4:188.172.128.0/20 ip4:192.161.144.0/20 ip4:216.198.0.0/18 ~all",
+     "name": "mail.zendesk.com.",
+     "type": 16
+    }
+   ],
+   "CD": false,
+   "Question": [
+    {
+     "name": "mail.zendesk.com.",
+     "type": 16
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "microsoft.com|MX": {
+   "AD": false,
+   "Answer": [
+    {
+     "TTL": 2216,
+     "data": "10 microsoft-com.mail.protection.outlook.com.",
+     "name": "microsoft.com.",
+     "type": 15
+    }
+   ],
+   "CD": false,
+   "Question": [
+    {
+     "name": "microsoft.com.",
+     "type": 15
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "microsoft.com|TXT": {
+   "AD": false,
+   "Answer": [
+    {
+     "TTL": 1957,
+     "data": "google-site-verification=uhh5_jbxpcQgnb-A7gDIjlrr5Ef34lA2t2_BAveYpnk",
+     "name": "microsoft.com.",
+     "type": 16
+    },
+    {
+     "TTL": 1957,
+     "data": "atlassian-domain-verification=Sn5AwyIdVgkaRaJA/IKj7ZFMnWeCBnppa9bXGLuJvsakRHH4lYoBxS8g7GVlud9M",
+     "name": "microsoft.com.",
+     "type": 16
+    },
+    {
+     "TTL": 1957,
+     "data": "v=MCPv1; k=ecdsap384; p=A8qndBCDJGtFF2+3v/IPIMmM0SaVcrJBoSue7rKob6sUeK7QGeFuWkrtvze3AiqUDA==",
+     "name": "microsoft.com.",
+     "type": 16
+    },
+    {
+     "TTL": 1957,
+     "data": "google-site-verification=pjPOauSPcrfXOZS9jnPPa5axowcHGCDAl1_86dCqFpk",
+     "name": "microsoft.com.",
+     "type": 16
+    },
+    {
+     "TTL": 1957,
+     "data": "airtable-verification=79a09e4a8013ff5737798ffb4ea88eee",
+     "name": "microsoft.com.",
+     "type": 16
+    },
+    {
+     "TTL": 1957,
+     "data": "d365mktkey=heYmJ57sWrwMjCgIG1xRwTREJrQokUIDtBcNfGuxoWQx",
+     "name": "microsoft.com.",
+     "type": 16
+    },
+    {
+     "TTL": 1957,
+     "data": "hpe-greenlake-domain-verification=495143304a3330533363357a57684f6335556f316f55654675523541464d3954",
+     "name": "microsoft.com.",
+     "type": 16
+    },
+    {
+     "TTL": 1957,
+     "data": "ms-domain-verification=d6545068-89f7-4432-b947-0b137e8a9fe3",
+     "name": "microsoft.com.",
+     "type": 16
+    },
+    {
+     "TTL": 1957,
+     "data": "d365mktkey=6358r1b7e13hox60tl1uagv14",
+     "name": "microsoft.com.",
+     "type": 16
+    },
+    {
+     "TTL": 1957,
+     "data": "google-site-verification=GfDnTUdATPsK1230J0mXbfsYw-3A9BVMVaKSd4DcKgI",
+     "name": "microsoft.com.",
+     "type": 16
+    },
+    {
+     "TTL": 1957,
+     "data": "v=MCPv1; k=ecdsap384; p=AqXeTHJ/1FCYeuvJ8dc1B+X3uHaa7m2W0s31vzL4opnrJlSaBdtbWTY8Ti5WiZnu9Q==",
+     "name": "microsoft.com.",
+     "type": 16
+    },
+    {
+     "TTL": 1957,
+     "data": "v=MCPv1; k=ecdsap384; p=AoHTKEi2W8L2P8cf9CoDicIxYiuttTkwtIeFOqYCewBGoRZiiF+9/92saUkIDERGAA==",
+     "name": "microsoft.com.",
+     "type": 16
+    },
+    {
+     "TTL": 1957,
+     "data": "fg2t0gov9424p2tdcuo94goe9j",
+     "name": "microsoft.com.",
+     "type": 16
+    },
+    {
+     "TTL": 1957,
+     "data": "d365mktkey=SxDf1EZxLvMwx6eEZUxzjFFgHoapF8DvtWEUjwq7ZTwx",
+     "name": "microsoft.com.",
+     "type": 16
+    },
+    {
+     "TTL": 1957,
+     "data": "ms-domain-verification=25524f4b-1476-489c-a086-30f4c5016ecc",
+     "name": "microsoft.com.",
+     "type": 16
+    },
+    {
+     "TTL": 1957,
+     "data": "MS=ms79629062",
+     "name": "microsoft.com.",
+     "type": 16
+    },
+    {
+     "TTL": 1957,
+     "data": "d365mktkey=JlXV17lfZjyvWxNje1qiP390ACSKzTxo5mGqZ3V2BmYx",
+     "name": "microsoft.com.",
+     "type": 16
+    },
+    {
+     "TTL": 1957,
+     "data": "google-site-verification=M--CVfn_YwsV-2FGbCp_HFaEj23BmT0cTF4l8hXgpvM",
+     "name": "microsoft.com.",
+     "type": 16
+    },
+    {
+     "TTL": 1957,
+     "data": "d365mktkey=ZGFU0tlXPekPusNHPo5QQQWpVf0gic0xpuKroNy3NQEx",
+     "name": "microsoft.com.",
+     "type": 16
+    },
+    {
+     "TTL": 1957,
+     "data": "facebook-domain-verification=fwzwhbbzwmg5fzgotc2go51olc3566",
+     "name": "microsoft.com.",
+     "type": 16
+    },
+    {
+     "TTL": 1957,
+     "data": "dobtdihqagnr18hea8uv1h1mvq",
+     "name": "microsoft.com.",
+     "type": 16
+    },
+    {
+     "TTL": 1957,
+     "data": "v=MCPv1; k=ecdsap384; p=As/XxnDWZFxFwHvRZj+HbG5/ImtAeabLkiOWu1h7wCJQFAR216E9HoYQ5Hy6o7StoQ==",
+     "name": "microsoft.com.",
+     "type": 16
+    },
+    {
+     "TTL": 1957,
+     "data": "d365mktkey=Fu49WtSTeClkHtK7S14227RIVpGwwGrzEsO6RVs1I2Ax",
+     "name": "microsoft.com.",
+     "type": 16
+    },
+    {
+     "TTL": 1957,
+     "data": "v=MCPv1; k=ecdsap384; p=A5JeyhIFWFj4/epHJwt29GRUSrFwGSwXhrhDMAUSklMhfXjI7gi/ekY/fQSWToZdCw==",
+     "name": "microsoft.com.",
+     "type": 16
+    },
+    {
+     "TTL": 1957,
+     "data": "v=spf1 include:_spf-a.microsoft.com include:_spf-b.microsoft.com include:_spf-c.microsoft.com include:_spf-ssg-a.msft.net include:_spf1-meo.microsoft.com -all",
+     "name": "microsoft.com.",
+     "type": 16
+    },
+    {
+     "TTL": 1957,
+     "data": "zoom-domain-verification=ZOOM_verify_e97a3d385acb4c47b9b924609a280524",
+     "name": "microsoft.com.",
+     "type": 16
+    },
+    {
+     "TTL": 1957,
+     "data": "hcp-domain-verification=3ce174a8b9fba88909633ab13eb1d81ce0123454745d66e500052ed84b7248a1",
+     "name": "microsoft.com.",
+     "type": 16
+    },
+    {
+     "TTL": 1957,
+     "data": "d365mktkey=3l6dste9txazu0Qd2zu4135PUB4E35txLxyzJxjkPbsx",
+     "name": "microsoft.com.",
+     "type": 16
+    },
+    {
+     "TTL": 1957,
+     "data": "ms-domain-verification=561512fc-b4ba-4ac7-a946-e464c8f49f1b",
+     "name": "microsoft.com.",
+     "type": 16
+    },
+    {
+     "TTL": 1957,
+     "data": "mixpanel-domain-verify=5803bc4c-5bb6-4ce1-8076-753800097373",
+     "name": "microsoft.com.",
+     "type": 16
+    },
+    {
+     "TTL": 1957,
+     "data": "anthropic-domain-verification-phksss=GZrrKDUR4klRLFCvxyOvqcNGE",
+     "name": "microsoft.com.",
+     "type": 16
+    },
+    {
+     "TTL": 1957,
+     "data": "1password-site-verification=35ZTURTFFFDC5BW7GFQKRJ77QM",
+     "name": "microsoft.com.",
+     "type": 16
+    },
+    {
+     "TTL": 1957,
+     "data": "v=MCPv1; k=ecdsap384; p=An4mJIFLRys9h1EvjX18SJs5p1uEF5MHcs2JJLYPrI48C5Qt9FpaZEM0sQTV4JvNYw==",
+     "name": "microsoft.com.",
+     "type": 16
+    },
+    {
+     "TTL": 1957,
+     "data": "hubspot-developer-verification=OTQ5NGIwYWEtODNmZi00YWE1LTkyNmQtNDhjMDMxY2JjNDAx",
+     "name": "microsoft.com.",
+     "type": 16
+    },
+    {
+     "TTL": 1957,
+     "data": "ms-domain-verification=1c4e4677-e58f-4117-8d61-e5b2810388c2",
+     "name": "microsoft.com.",
+     "type": 16
+    },
+    {
+     "TTL": 1957,
+     "data": "_zx2p8gpzv720db2aqmozy4jhwk2nl43",
+     "name": "microsoft.com.",
+     "type": 16
+    },
+    {
+     "TTL": 1957,
+     "data": "d365mktkey=wbU64GRacxVEQxwcLSQnx0zisXLYzgUbfvsufIqO9ZUx",
+     "name": "microsoft.com.",
+     "type": 16
+    },
+    {
+     "TTL": 1957,
+     "data": "d365mktkey=PNcDqkW71x8VOUhcE96aGM4l5PYX1gnlRl6ieXUl5eMx",
+     "name": "microsoft.com.",
+     "type": 16
+    },
+    {
+     "TTL": 1957,
+     "data": "atlassian-domain-verification=xvoaqRfxSg3PnlVnR4xCSOlKyw1Aln0MMxRiKXnwWroFG7vI76TUC8xYb03MwMXv",
+     "name": "microsoft.com.",
+     "type": 16
+    },
+    {
+     "TTL": 1957,
+     "data": "openai-domain-verification=dv-sFtCvKOlWoe31gpoSvs7cqsP",
+     "name": "microsoft.com.",
+     "type": 16
+    },
+    {
+     "TTL": 1957,
+     "data": "linear-domain-verification=iuq6saifcnbe",
+     "name": "microsoft.com.",
+     "type": 16
+    },
+    {
+     "TTL": 1957,
+     "data": "liveramp-site-verification=kxcV8fDH_FUNUZQEcAO6lwgim47f_hNLgMP4VG0PF_Q",
+     "name": "microsoft.com.",
+     "type": 16
+    },
+    {
+     "TTL": 1957,
+     "data": "d365mktkey=QDa792dLCZhvaAOOCe2Hz6WTzmTssOp1snABhxWibhMx",
+     "name": "microsoft.com.",
+     "type": 16
+    },
+    {
+     "TTL": 1957,
+     "data": "google-site-verification=mEAmcTy1e8jIB9W6ENPk2GDg9hjuNytQQRGlK0hPm0c",
+     "name": "microsoft.com.",
+     "type": 16
+    },
+    {
+     "TTL": 1957,
+     "data": "t7sebee51jrj7vm932k531hipa",
+     "name": "microsoft.com.",
+     "type": 16
+    },
+    {
+     "TTL": 1957,
+     "data": "sitecore-domain-verification=1d46cb5467624e33a408d14324874088",
+     "name": "microsoft.com.",
+     "type": 16
+    },
+    {
+     "TTL": 1957,
+     "data": "v=MCPv1; k=ecdsap384; p=A/78JIxAOlNwq8f0T/l50w7zhwQFpEuB8/Jz9CafdXNX7ewOluYpS/EEcSmLgxsHXg==",
+     "name": "microsoft.com.",
+     "type": 16
+    },
+    {
+     "TTL": 1957,
+     "data": "workplace-domain-verification=lK0QDLk73xymCYMKUXNpfKAT8TY5Mx",
+     "name": "microsoft.com.",
+     "type": 16
+    },
+    {
+     "TTL": 1957,
+     "data": "docusign=d5a3737c-c23c-4bd0-9095-d2ff621f2840",
+     "name": "microsoft.com.",
+     "type": 16
+    },
+    {
+     "TTL": 1957,
+     "data": "d365mktkey=j2qHWq9BHdaa3ZXZH8x64daJZxEWsFa0dxDeilxDoYYx",
+     "name": "microsoft.com.",
+     "type": 16
+    },
+    {
+     "TTL": 1957,
+     "data": "ms-domain-verification=65f91178-9dfb-41cd-929d-08d1a38ed607",
+     "name": "microsoft.com.",
+     "type": 16
+    },
+    {
+     "TTL": 1957,
+     "data": "v=MCPv1; k=ecdsap384; p=Asc8WWov6gsmCCzn4CSrwRuJIh5SqvaitKz/LlTW+SD54lLC52wzcnWhlTI416p2vw==",
+     "name": "microsoft.com.",
+     "type": 16
+    },
+    {
+     "TTL": 1957,
+     "data": "v=MCPv1; k=ecdsap384; p=A/Mf6IKdZzcHfBvpiVz9rkdPTIcCP5IbRDdEkeP3PgXEXF3mNjorahOwaYlMINBF5A==",
+     "name": "microsoft.com.",
+     "type": 16
+    },
+    {
+     "TTL": 1957,
+     "data": "google-site-verification=uFg3wr5PWsK8lV029RoXXBBUW0_E6qf1WEWVHhetkOY",
+     "name": "microsoft.com.",
+     "type": 16
+    },
+    {
+     "TTL": 1957,
+     "data": "d365mktkey=8fEQahTresJms7tZGxGFr94T1zDz36oCbUt1LJc99mox",
+     "name": "microsoft.com.",
+     "type": 16
+    },
+    {
+     "TTL": 1957,
+     "data": "ms-domain-verification=478640ad-6524-43d5-86c4-a914804b9e93",
+     "name": "microsoft.com.",
+     "type": 16
+    },
+    {
+     "TTL": 1957,
+     "data": "d365mktkey=3uc1cf82cpv750lzk70v9bvf2",
+     "name": "microsoft.com.",
+     "type": 16
+    },
+    {
+     "TTL": 1957,
+     "data": "v=MCPv1; k=ecdsap384; p=Azw9+u4M8RoH+bxJidKAZzGDmsPkzY1N4cO7rB/uC5x1RBoNfMyBlH/ott0lpo4pOQ==",
+     "name": "microsoft.com.",
+     "type": 16
+    }
+   ],
+   "CD": false,
+   "Question": [
+    {
+     "name": "microsoft.com.",
+     "type": 16
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "mktomail.com|TXT": {
+   "AD": false,
+   "Answer": [
+    {
+     "TTL": 473,
+     "data": "MS=ms63804055",
+     "name": "mktomail.com.",
+     "type": 16
+    },
+    {
+     "TTL": 473,
+     "data": "v=spf1 ip4:199.15.212.0/22 ip4:72.3.185.0/24 ip4:72.32.154.0/24 ip4:72.32.217.0/24 ip4:72.32.243.0/24 ip4:94.236.119.0/26 ip4:37.188.97.188/32 ip4:185.28.196.0/22 ip4:192.28.128.0/18 ip4:103.237.104.0/22 ip4:130.248.172.0/24 ip4:130.248.173.0/24 ~all",
+     "name": "mktomail.com.",
+     "type": 16
+    },
+    {
+     "TTL": 473,
+     "data": "MS=ms86038015",
+     "name": "mktomail.com.",
+     "type": 16
+    },
+    {
+     "TTL": 473,
+     "data": "yahoo-verification-key=b3fByyORggzdu8uzicQakiKHtuQj7bXZxVFk5bCi1Jk=",
+     "name": "mktomail.com.",
+     "type": 16
+    },
+    {
+     "TTL": 473,
+     "data": "google-site-verification=hlFqCorHDm61oaA9tEbxS2EoxvmpThp60Z3A8osUq5I",
+     "name": "mktomail.com.",
+     "type": 16
+    }
+   ],
+   "CD": false,
+   "Question": [
+    {
+     "name": "mktomail.com.",
+     "type": 16
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "paypal.com|MX": {
+   "AD": true,
+   "Answer": [
+    {
+     "TTL": 1229,
+     "data": "10 mx2.paypalcorp.com.",
+     "name": "paypal.com.",
+     "type": 15
+    },
+    {
+     "TTL": 1229,
+     "data": "10 mx1.paypalcorp.com.",
+     "name": "paypal.com.",
+     "type": 15
+    }
+   ],
+   "CD": false,
+   "Question": [
+    {
+     "name": "paypal.com.",
+     "type": 15
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "paypal.com|TXT": {
+   "AD": true,
+   "Answer": [
+    {
+     "TTL": 59,
+     "data": "mgverify=e00c4bf7480ee22be851faa9acd20e41b8fd0f7b75b434bbe38aa257e5aae3a0",
+     "name": "paypal.com.",
+     "type": 16
+    },
+    {
+     "TTL": 59,
+     "data": "Notion_verify_uVqjH2PpjVthR9xxfR5BZGsuYGtqb6Za4uDHPaA917v5Cg5J0rRwiATz84PWHZh8Px7vFK",
+     "name": "paypal.com.",
+     "type": 16
+    },
+    {
+     "TTL": 59,
+     "data": "globalsign-domain-verification=KXa3jn_dNODlTVQ4eg1Wx3vA-RrHZ2K7iLQN0vdJBx",
+     "name": "paypal.com.",
+     "type": 16
+    },
+    {
+     "TTL": 59,
+     "data": "stripe-verification=549bef27619f14f935a84c6a23492e80f49ff57a341d9ddc74d8486881cd0d8c",
+     "name": "paypal.com.",
+     "type": 16
+    },
+    {
+     "TTL": 59,
+     "data": "mgf84gx1cv1c759pmjqx0wnths9ss9f6",
+     "name": "paypal.com.",
+     "type": 16
+    },
+    {
+     "TTL": 59,
+     "data": "workplace-domain-verification=F7ezsH9uapvYDGd2VtPARy1qq9ymN6",
+     "name": "paypal.com.",
+     "type": 16
+    },
+    {
+     "TTL": 59,
+     "data": "v=spf1 include:pp._spf.paypal.com include:3ph1._spf.paypal.com include:3ph2._spf.paypal.com include:3ph3._spf.paypal.com include:3ph4._spf.paypal.com include:sendgrid.net include:aspmx.pardot.com ~all",
+     "name": "paypal.com.",
+     "type": 16
+    },
+    {
+     "TTL": 59,
+     "data": "adobe-idp-site-verification=11600efbec96c0e73dd8820cd33ca906ec4302aea4487d208a42a2b01806144c",
+     "name": "paypal.com.",
+     "type": 16
+    },
+    {
+     "TTL": 59,
+     "data": "docker-verification=2deb3c1f-56d2-4fe4-8a09-d48b7bf8a918",
+     "name": "paypal.com.",
+     "type": 16
+    },
+    {
+     "TTL": 59,
+     "data": "intersight=6d86ec09a7c6926c6f9b8eff8ef0ef06679d84aab4999756a0920a8d430ed8ae",
+     "name": "paypal.com.",
+     "type": 16
+    },
+    {
+     "TTL": 59,
+     "data": "atlassian-domain-verification=Q8BdHlO6NYSN5njfC2rlbPQxksVfADlcxarxq4fesYJErtGKylvfcfyfwrPD/wnv",
+     "name": "paypal.com.",
+     "type": 16
+    },
+    {
+     "TTL": 59,
+     "data": "MS=ms95960309",
+     "name": "paypal.com.",
+     "type": 16
+    }
+   ],
+   "CD": false,
+   "Question": [
+    {
+     "name": "paypal.com.",
+     "type": 16
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "pp._spf.paypal.com|TXT": {
+   "AD": true,
+   "Answer": [
+    {
+     "TTL": 3,
+     "data": "v=spf1 ip4:173.0.84.224/27 ip4:66.211.170.85/30 ip4:66.211.170.88/29 ip4:173.224.165.0/26 ip4:173.224.166.48/28 ip4:173.0.94.244/30 ip4:173.224.161.128/25 ip4:173.0.84.0/29 -all",
+     "name": "pp._spf.paypal.com.",
+     "type": 16
+    }
+   ],
+   "CD": false,
+   "Question": [
+    {
+     "name": "pp._spf.paypal.com.",
+     "type": 16
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "sendgrid.net|TXT": {
+   "AD": false,
+   "Answer": [
+    {
+     "TTL": 4,
+     "data": "yahoo-verification-key=TrufSXS+dfythA5AIMbLUnkX38rjr1HR93gbqHUSY74=",
+     "name": "sendgrid.net.",
+     "type": 16
+    },
+    {
+     "TTL": 4,
+     "data": "cemmvnbghpsb500d7c19e35fgm",
+     "name": "sendgrid.net.",
+     "type": 16
+    },
+    {
+     "TTL": 4,
+     "data": "p8bnb2lp424dkl3c4io1aemiei",
+     "name": "sendgrid.net.",
+     "type": 16
+    },
+    {
+     "TTL": 4,
+     "data": "i52uk89q4nfe1mpgqv5qsmsj3j.",
+     "name": "sendgrid.net.",
+     "type": 16
+    },
+    {
+     "TTL": 4,
+     "data": "google-site-verification=1UEf8ey-RibUjY6gnpqIZFjWNqMknmeyeHz1zTmj0DE",
+     "name": "sendgrid.net.",
+     "type": 16
+    },
+    {
+     "TTL": 4,
+     "data": "l8bqrl0r33q4joeb79q8uuj009",
+     "name": "sendgrid.net.",
+     "type": 16
+    },
+    {
+     "TTL": 4,
+     "data": "utjqqjvmeadmlva41ectre9gd3",
+     "name": "sendgrid.net.",
+     "type": 16
+    },
+    {
+     "TTL": 4,
+     "data": "5m3r13nvilmq8tgf5foh6ki1uv",
+     "name": "sendgrid.net.",
+     "type": 16
+    },
+    {
+     "TTL": 4,
+     "data": "mailru-verification: 2e3995fa8a7d00e0",
+     "name": "sendgrid.net.",
+     "type": 16
+    },
+    {
+     "TTL": 4,
+     "data": "v=spf1 ip4:167.89.0.0/17 ip4:208.117.48.0/20 ip4:50.31.32.0/19 ip4:198.37.144.0/20 ip4:198.21.0.0/21 ip4:192.254.112.0/20 ip4:168.245.0.0/17 ip4:149.72.0.0/16 ip4:159.183.0.0/16 ip4:134.128.64.0/18 ip4:159.26.176.0/20 include:ab.sendgrid.net ~all",
+     "name": "sendgrid.net.",
+     "type": 16
+    },
+    {
+     "TTL": 4,
+     "data": "6ifgg010qg6mquqt5lodun8qds",
+     "name": "sendgrid.net.",
+     "type": 16
+    }
+   ],
+   "CD": false,
+   "Question": [
+    {
+     "name": "sendgrid.net.",
+     "type": 16
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "servers.mcsv.net|TXT": {
+   "AD": false,
+   "Answer": [
+    {
+     "TTL": 49,
+     "data": "v=spf1 ip4:205.201.128.0/20 ip4:198.2.128.0/18 ip4:148.105.0.0/16 -all",
+     "name": "servers.mcsv.net.",
+     "type": 16
+    }
+   ],
+   "CD": false,
+   "Question": [
+    {
+     "name": "servers.mcsv.net.",
+     "type": 16
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "spf.mandrillapp.com|TXT": {
+   "AD": false,
+   "Answer": [
+    {
+     "TTL": 13694,
+     "data": "v=spf1 ip4:198.2.128.0/24 ip4:198.2.132.0/22 ip4:198.2.136.0/23 ip4:198.2.145.0/24 ip4:198.2.186.0/23 ip4:205.201.131.0/24 ip4:205.201.134.128/25 ip4:205.201.136.0/23 ip4:205.201.139.0/24 ip4:198.2.177.0/24 ip4:198.2.178.0/23 ip4:198.2.180.0/24 ~all",
+     "name": "spf.mandrillapp.com.",
+     "type": 16
+    }
+   ],
+   "CD": false,
+   "Question": [
+    {
+     "name": "spf.mandrillapp.com.",
+     "type": 16
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "spf.protection.outlook.com|TXT": {
+   "AD": false,
+   "Answer": [
+    {
+     "TTL": 458,
+     "data": "v=spf1 ip4:40.92.0.0/15 ip4:40.107.0.0/16 ip4:52.100.0.0/15 ip4:52.102.0.0/16 ip4:52.103.0.0/17 ip4:104.47.0.0/17 ip6:2a01:111:f400::/48 ip6:2a01:111:f403::/49 ip6:2a01:111:f403:8000::/51 ip6:2a01:111:f403:c000::/51 ip6:2a01:111:f403:f000::/52 -all",
+     "name": "spf.protection.outlook.com.",
+     "type": 16
+    }
+   ],
+   "CD": false,
+   "Question": [
+    {
+     "name": "spf.protection.outlook.com.",
+     "type": 16
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "spf1.mcsv.net|TXT": {
+   "AD": false,
+   "Answer": [
+    {
+     "TTL": 20821,
+     "data": "v=spf1 ip4:205.201.128.0/20 ip4:198.2.128.0/18 ?all",
+     "name": "spf1.mcsv.net.",
+     "type": 16
+    }
+   ],
+   "CD": false,
+   "Question": [
+    {
+     "name": "spf1.mcsv.net.",
+     "type": 16
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  },
+  "stspg-customer.com|TXT": {
+   "AD": false,
+   "Answer": [
+    {
+     "TTL": 6,
+     "data": "v=spf1 ip4:23.253.182.103 ip4:23.253.183.145 ip4:23.253.183.146 ip4:23.253.183.147 ip4:23.253.183.148 ip4:23.253.183.150 ip4:166.78.68.221 ip4:167.89.46.159 ip4:167.89.64.9 ip4:167.89.65.0 ip4:167.89.65.53 ip4:167.89.65.100 ip4:167.89.74.233 ip4:167.89.75.33 ip4:167.89.75.126 ip4:167.89.75.136 ip4:167.89.75.164 ip4:192.237.159.42 ip4:192.237.159.43 ip4:159.112.242.162 ip4:159.135.228.10 ip4:198.244.56.107 ip4:198.244.56.108 ip4:198.244.56.109 ip4:198.244.56.111 ip4:198.244.56.112 ip4:198.244.56.113 ip4:198.244.56.114 ip4:198.244.56.115 ip4:204.220.181.105 ~all",
+     "name": "stspg-customer.com.",
+     "type": 16
+    }
+   ],
+   "CD": false,
+   "Question": [
+    {
+     "name": "stspg-customer.com.",
+     "type": 16
+    }
+   ],
+   "RA": true,
+   "RD": true,
+   "Status": 0,
+   "TC": false
+  }
+ }
+}
