@@ -25,6 +25,8 @@ github.com's record shows 8, but the records behind two of its includes add one 
 real total of **10** — exactly at the limit, and under-reported by two if you count only the
 top-level record. Add one more ordinary include and the real count is 11 while a top-level count
 still says 9. Past ten, receivers return PermError and the SPF is simply void.
+(The story of how the site's own checker got this wrong first:
+[My SPF checker said GitHub was at 8 of 10 DNS lookups. The real number is 10.](https://dev.to/examineip/my-spf-checker-said-github-was-at-8-of-10-dns-lookups-the-real-number-is-10-b6e))
 
 **Two records is not "use the first one".** Two SPF records is a PermError. Two DMARC records
 means DMARC is **not applied at all** (RFC 7489 §6.6.3). A checker that takes the first record
