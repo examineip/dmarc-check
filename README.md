@@ -8,7 +8,7 @@ rules that simple checkers get wrong.
 One file, no dependencies. Works in Node 18+ and the browser, over DNS-over-HTTPS.
 
 ```js
-const dmarc = require('dmarc-check');
+const dmarc = require('./dmarc-check');
 
 const r = await dmarc.check('github.com');
 r.verdict;              // 'partial'  (p=quarantine)
